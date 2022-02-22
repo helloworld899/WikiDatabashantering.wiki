@@ -1,1 +1,1 @@
-Welcome to the WikiDatabashantering wiki!
+Welcome to the Databashantering wiki!
