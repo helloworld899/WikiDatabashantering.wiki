@@ -1,6 +1,4 @@
-# Första veckan
 
-Vi har gått igenom SQL kommandon.
 
 Övning till onsdagen 22 feb 2022:
 
